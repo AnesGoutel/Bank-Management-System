@@ -115,17 +115,9 @@ This project demonstrates:
 - ✅ **User Interface Design**: Creating intuitive console-based menus
 - ✅ **Error Handling**: Implementing validation and safety checks
 
----
 
-## 🔮 Future Enhancements
 
-- [ ] Implement user authentication system for admin access
-- [ ] Add transaction history logging
-- [ ] Support for multiple currencies
-- [ ] Database integration (MySQL/SQLite)
-- [ ] Transfer functionality between accounts
-- [ ] Interest calculation for savings accounts
-- [ ] Export reports to CSV/PDF
+
 
 
 
