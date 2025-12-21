@@ -35,7 +35,7 @@ The application offers an intuitive menu-driven interface for bank administrator
 
 ## 🛠️ Technical Highlights
 
-- **Language**: C++ (C++11 or later)
+- **Language**: C++ 
 - **Data Structures**: STL `vector` for dynamic client management
 - **File I/O**: `fstream` for persistent data storage and retrieval
 - **Modular Design**: Well-organized functions with clear separation of concerns
@@ -49,7 +49,7 @@ The application offers an intuitive menu-driven interface for bank administrator
 bank-management-system/
 │
 ├── main.cpp              # Main application source code
-├── Malik.txt             # Client data storage file (auto-generated)
+├── Document.txt             # Client data storage file (auto-generated)
 └── README.md             # Project documentation
 ```
 
